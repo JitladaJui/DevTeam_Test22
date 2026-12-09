@@ -1,0 +1,177 @@
+
+/* ตั้งค่าพื้นฐาน */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Prompt', sans-serif;
+    background-color: #f0f7ff;
+    color: #263445;
+}
+
+/* ส่วนหัวเว็บไซต์ */
+header {
+    background: linear-gradient(135deg, #0077cc, #00509d);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+/* เมนูนำทาง */
+nav {
+    background-color: white;
+    padding: 16px;
+    border-radius: 12px;
+    max-width: 750px;
+    margin: auto;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+nav a {
+    color: #0066aa;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff9800;
+}
+
+/* เนื้อหาหลัก */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* กล่องต้อนรับ */
+.welcome {
+    background-color: white;
+    padding: 45px 25px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    margin-bottom: 35px;
+}
+
+.welcome h2 {
+    color: #0066aa;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    color: #667788;
+    line-height: 1.8;
+}
+
+/* หัวข้อสินค้า */
+.section-title {
+    color: #00509d;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* จัดเรียงสินค้า */
+.products {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* กล่องสินค้า */
+.product-card {
+    background-color: white;
+    border-radius: 16px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* ไอคอนสินค้า */
+.product-icon {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+/* ชื่อสินค้า */
+.product-card h3 {
+    color: #263e59;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* ราคา */
+.price {
+    color: #e67e22;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* ปุ่มดูรายละเอียด */
+.btn {
+    display: inline-block;
+    background-color: #0077cc;
+    color: white;
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #004f91;
+}
+
+/* ส่วนท้ายเว็บไซต์ */
+footer {
+    background-color: #003b70;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 50px;
+    line-height: 1.8;
+}
+
+/* รองรับหน้าจอมือถือ */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome h2 {
+        font-size: 23px;
+    }
+}
